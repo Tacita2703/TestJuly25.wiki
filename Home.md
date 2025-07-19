@@ -18,7 +18,7 @@ Here is my text.
 
 ## UPLOADING FILES AND IMAGES
 
-
+![](https://github.com/Tacita2703/TestJuly25/blob/main/Technical%20writer%20(17).png)
 
 ### Heading 3
 

@@ -1,6 +1,23 @@
 # Heading 1
 
-Here is my text.
+# Contents
+1. [YT VIDEO](#YT-VIDEO)
+1. [UPLOADING FILES AND IMAGES](#uploading-files-and-images)
+2. [UPLOADING FILES AND IMAGES SUBTITLE](#uploading-files-and-images-subtitle)
+2. [Table 2](#Table-2)
+3. [Image](#Image)
+4. [Mail Link](#Mail-Link)
+
+
+# YT VIDEO
+
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=wC4iupUX_A8"> 
+		<img src="https://img.youtube.com/vi/wC4iupUX_A8/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+
 
 ## TABLES
 
@@ -18,8 +35,14 @@ Here is my text.
 
 ## UPLOADING FILES AND IMAGES
 
+### UPLOADING FILES AND IMAGES subtitle
+
 ![](https://github.com/Tacita2703/TestJuly25/blob/main/Technical%20writer%20(17).png)
 
-### Heading 3
+## CREATE A MAIL LINK
+
+[tacita.bugnath@live.com](mailto:tacita.bugnath@live.com)
+
+mailto:https://sobermillennial.substack.com/
 
 Welcome to the TestJuly25 wiki!
